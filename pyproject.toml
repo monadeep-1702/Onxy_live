@@ -149,7 +149,7 @@ dev = [
     "hypothesis==6.170.14",
     "ipykernel==6.29.5",
     "manygo==0.2.0",
-    "matplotlib==3.10.8",
+    "matplotlib==3.11.2",
     "ty==0.0.63",
     "openapi-generator-cli==7.17.0",
     # deployment/tests and tools/helm import yaml when CI installs only this group.
